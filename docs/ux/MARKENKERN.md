@@ -207,6 +207,15 @@ Nicht bewusst weggelassen, er wusste nur nicht, wie er sie umschreiben soll.
 - **Angefangenes will man beenden:** Unterbrochene Aufgaben nimmt man gern wieder auf (Ovsiankina 1928). Eine offene Frage zieht den Kopf mit.
 - **Auch der „verlorene“ Fall ist ein Gewinn:** Schon das Beantworten im Kopf ist Abrufübung und stärkt das Gedächtnis (Testeffekt, Roediger & Karpicke 2006). Selbst wenn du danach scrollst, hast du gelernt. Das passt zu E15: Erfolg ist relativ.
 
+### Was der Score im Banner auslöst ✅ (E37)
+*Owner:* Er zeigt dir, was **schon gewachsen** ist, **nie, was du verlierst**. Das Banner löst nichts Negatives aus. Zum Score steht **kein Text**. Ohne Text regt er eher dazu an, ihn noch größer werden zu lassen.
+
+*Prüfbar:*
+- Kein Verlust, kein Rückgang, keine Warnung im Banner.
+- Kein Text zum Score. Er spricht für sich.
+
+*Hintergrund:* Rückmeldung über die eigene Kompetenz stärkt die innere Motivation, solange sie **informiert** und nicht **kontrolliert** (Kognitive Bewertungstheorie, Deci & Ryan). Ein Kommentar wie „Lass ihn nicht verkümmern“ würde kontrollieren, das bloße Bild informiert. Sichtbarer Fortschritt motiviert (Fortschrittsprinzip, Amabile & Kramer 2011). Ob das ohne Text hier wirklich stärker wirkt, ist eine Annahme und wird im Alltagstest beobachtet (Phase 6).
+
 ### Noch zu klären in 1.4
 - Was passiert, wenn du eine Mitteilung ignorierst?
 - Wofür er **nicht** lobt (aus 1.3 verschoben)

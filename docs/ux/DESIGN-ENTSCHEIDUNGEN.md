@@ -262,6 +262,17 @@ Hier steht jede Entscheidung aus dem [Design-Prozess](DESIGN-FAHRPLAN.md) zusamm
 - **Grund:** passt zum Charakter. Er redet TikTok nicht schlecht (Attribut 2), er handelt statt zu argumentieren (E32), und die Wahl bleibt bei dir (Attribut 1).
 - **Merke:** Für die Frage gilt hier „leicht“ vor „fordernd“, anders als am Schreibtisch (E9). Ziel ist an dieser Stelle der Wechsel, nicht die Lernleistung.
 
+### E37 · Was der Score im Banner auslöst ✅
+- **Datum:** 25.11.2026
+- **Alternativen:**
+  - (a) zeigen, was schon gewachsen ist *(Owner)*
+  - (b) zeigen, was du gleich verlieren könntest *(Prüfung, als Gefahr genannt)*
+  - (c) den Score mit Text versehen, etwa einem Kommentar zum Baum *(Prüfung, als Frage)*
+- **Entscheidung:** (a), ohne Text. Der Score zeigt nur, was gewachsen ist, nie einen Verlust. Das Banner löst nichts Negatives aus.
+- **Grund (Owner):** Ohne Text regt der Score eher dazu an, ihn noch größer werden zu lassen.
+- **Merke:** Das ist eine Annahme des Owners. Sie passt zur Forschung (siehe MARKENKERN §4), ist für diese App aber noch nicht geprüft. Im Alltagstest in Phase 6 beobachten.
+- **Bezug zu E18:** Auch wenn eine Serie später verfallen kann, zeigt das Banner nur Wachstum.
+
 ---
 
 ## Offen für spätere Phasen
