@@ -228,6 +228,20 @@ Hier steht jede Entscheidung aus dem [Design-Prozess](DESIGN-FAHRPLAN.md) zusamm
 
 ---
 
+## Phase 1 · Abgrenzung (Schritt 1.4, in Arbeit)
+
+### E34 · Meldet er sich von selbst ✅
+- **Datum:** 25.11.2026
+- **Alternativen:**
+  - (a) nur da, wenn du die App selbst öffnest *(Prüfung, Frage zu Beginn von 1.4)*
+  - (b) er darf sich von selbst melden *(Owner)*
+- **Entscheidung:** (b), aber nur passend zur Lage. Die App kennt über Kalender und Moodle deinen Stundenplan und damit ungefähr, wann du los musst. Dazu kannst du angeben, wann du schlafen gehst. Liegt zum Beispiel zwischen dem Lernen am Schreibtisch und dem Schlafengehen zu wenig Zeit, kommt keine Mitteilung.
+- **Grenze zur Aufdringlichkeit (Owner):** Du bist zu dem Zeitpunkt schon mit etwas anderem beschäftigt, und diese Beschäftigung war geplant oder nachvollziehbar.
+- **Grund:** Ohne Auslöser kein Verhalten (Fogg), also muss er sich melden dürfen, um gegen TikTok in Bett und Bahn eine Chance zu haben. Attribut 4 bleibt gewahrt, weil er nur in Momenten kommt, in denen er nichts Geplantes unterbricht.
+- **Abgleich mit dem Funktionskonzept:** Das bisherige Konzept sieht keine Mitteilungen vor (07-UX §3.1 „Keine Benachrichtigungen“, nicht bindend; 04-FUNKTIONEN F-NAC: Verarbeitungsstatus ohne Mitteilung). Vereinbar bleibt LP5 (keine Mitteilungen während einer laufenden Vorlesung), denn die ist geplant. Neu wären eine Mitteilungsfunktion und die Angabe der Schlafenszeit. Mitteilungen unterwegs setzen das iPhone voraus (E23). Beides ist ein Punkt für das Funktionskonzept, nicht für das Design.
+
+---
+
 ## Offen für spätere Phasen
 
 ### E23 · iPhone im Konzept ❓

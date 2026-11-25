@@ -172,14 +172,24 @@ Nicht bewusst weggelassen, er wusste nur nicht, wie er sie umschreiben soll.
 - ✅ **Bewusstseinsphasen aus dem Marketing (Bahn, geklärt):** Laut Owner ein Grundprinzip, das die Wachheit von Menschen in Phasen einteilt, in denen sie zum Beispiel empfänglich für Werbung sind oder nicht. Quelle ist die **Aktivierungstheorie** der Konsumentenforschung (Kroeber-Riel): tonische und phasische Aktivierung sowie die Lambda-Hypothese. Vom Owner bestätigt: Lambda-Hypothese. Für das Design gilt nur die belegte Kernaussage: Die Wachheit schwankt über den Tag, und die Bahn soll die Aktivierung vor der Vorlesung anheben („Kopf aufwecken“).
 
 ### Offen für spätere Schritte
-- **Erste Frage für Schritt 1.4:** Meldet er sich je von selbst, etwa mit Erinnerungen, oder nur, wenn du die App öffnest? Spannung zwischen Attribut 4 („nicht aufdringlich“) und dem Ziel, eine bessere Alternative zu TikTok zu sein. Nach Fogg braucht ein Verhalten einen Auslöser.
 - **Serien, Punkte, Verlust (eigene Funktion mit Recherche):** Was wird gezählt, kann es verloren gehen, wie baut man es wieder auf? Nutzen durch tägliches Kommen gegen Demotivation nach einem Verlust. Erfahrung des Owners: 400 Snapchat-Flammen, einmal vergessen, alles weg. Das machte ihn traurig, und er hat danach nicht neu angefangen.
 - **Verhaltensanalyse:** Die App lernt, wann der Owner wie viel schafft (Phase 3, Funktionsumfang).
 - **Duolingo als Vorbild für verspieltes Aussehen.** Bisher nur von Screenshots bekannt (Phase 2, Moodboard).
 
 ## 4. Abgrenzung
 
-*offen*
+*In Arbeit.* Hier steht, was die App **nie** sein oder tun darf. Grenzen lassen sich oft leichter prüfen als Ziele, weil die Frage „Tut sie X?“ eine Ja-oder-Nein-Antwort hat.
+
+### Meldet er sich von selbst? ✅ (E34)
+*Owner:* Er darf sich melden. Über Kalender und Moodle kennt die App deinen Stundenplan und weiß ungefähr, wann du los musst. Du kannst angeben, wann du schlafen gehst. Ist der Abstand zwischen dem Lernen am Schreibtisch und dem Schlafengehen zu gering, brauchst du keine Mitteilung. **Aufdringlich wird es, wenn du zu dem Zeitpunkt schon mit etwas anderem beschäftigt bist und diese Beschäftigung geplant oder nachvollziehbar war.**
+
+*Prüfbar:* Für jede Mitteilung lässt sich sagen, ob sie in eine geplante oder nachvollziehbare Beschäftigung fällt. Wenn ja, ist sie ein Fehler.
+
+*Hintergrund:* Unterbrechungen kosten am wenigsten an natürlichen Übergängen zwischen zwei Tätigkeiten und am meisten mitten in einer Aufgabe (Iqbal & Bailey 2008). Mitteilungen, die zur Lage passen, statt zu festen Uhrzeiten zu kommen, heißen in der Forschung *Just-in-Time-Interventionen* (Nahum-Shani et al. 2018).
+
+### Noch zu klären in 1.4
+- Was passiert, wenn du eine Mitteilung ignorierst?
+- Wofür er **nicht** lobt (aus 1.3 verschoben)
 
 ## 5. Design-Prinzipien
 
