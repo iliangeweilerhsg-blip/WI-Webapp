@@ -187,6 +187,13 @@ Nicht bewusst weggelassen, er wusste nur nicht, wie er sie umschreiben soll.
 
 *Hintergrund:* Unterbrechungen kosten am wenigsten an natürlichen Übergängen zwischen zwei Tätigkeiten und am meisten mitten in einer Aufgabe (Iqbal & Bailey 2008). Mitteilungen, die zur Lage passen, statt zu festen Uhrzeiten zu kommen, heißen in der Forschung *Just-in-Time-Interventionen* (Nahum-Shani et al. 2018).
 
+### Wenn du eine Kurzvideo-Plattform öffnest 🔶 (E35)
+*Owner:* In dem Moment, in dem du auf eine Plattform mit Kurzvideos gehst, braucht es einen Anstoß. Vielleicht keine Mitteilung, sondern ein Banner: „Willst du das jetzt wirklich machen?“ Eventuell gekoppelt an einen App-Blocker. Der Grund: Der Wechsel in die Lern-App bringt dir viel mehr als Scrollen. Du verschwendest keine Zeit, lernst sogar etwas und schadest deiner psychischen Gesundheit nicht durch Doomscrolling.
+
+*Hintergrund:* Genau so arbeitet die App *one sec*. Sie schiebt vor Instagram oder TikTok eine kurze Pause mit einer Frage. In einer Studie wurden die Apps danach in gut einem Drittel der Fälle gar nicht mehr geöffnet, und nach sechs Wochen sank die Zahl der Öffnungen deutlich (Grüning, Riedel & Lorenz-Spreen 2023, PNAS). Wirksam war dort die **Reibung** selbst, also die kurze Pause und die Frage, keine Argumente.
+
+*Spannung aus der Prüfung (offen):* Die Begründung ist ein guter Grund für die Funktion. Als Text im Banner würde sie aber urteilen („du schadest deiner Gesundheit“), mit Worten statt Taten überzeugen und einen Nutzen behaupten, den die App im Einzelfall nicht belegen kann. Wer sich belehrt fühlt, wehrt sich eher gegen die Botschaft (Reaktanz, Brehm 1966). Wie das Banner mit deinen Attributen zusammenpasst, ist die nächste Frage.
+
 ### Noch zu klären in 1.4
 - Was passiert, wenn du eine Mitteilung ignorierst?
 - Wofür er **nicht** lobt (aus 1.3 verschoben)

@@ -240,6 +240,19 @@ Hier steht jede Entscheidung aus dem [Design-Prozess](DESIGN-FAHRPLAN.md) zusamm
 - **Grund:** Ohne Auslöser kein Verhalten (Fogg), also muss er sich melden dürfen, um gegen TikTok in Bett und Bahn eine Chance zu haben. Attribut 4 bleibt gewahrt, weil er nur in Momenten kommt, in denen er nichts Geplantes unterbricht.
 - **Abgleich mit dem Funktionskonzept:** Das bisherige Konzept sieht keine Mitteilungen vor (07-UX §3.1 „Keine Benachrichtigungen“, nicht bindend; 04-FUNKTIONEN F-NAC: Verarbeitungsstatus ohne Mitteilung). Vereinbar bleibt LP5 (keine Mitteilungen während einer laufenden Vorlesung), denn die ist geplant. Neu wären eine Mitteilungsfunktion und die Angabe der Schlafenszeit. Mitteilungen unterwegs setzen das iPhone voraus (E23). Beides ist ein Punkt für das Funktionskonzept, nicht für das Design.
 
+### E35 · Wenn du eine Kurzvideo-Plattform öffnest 🔶
+- **Datum:** 25.11.2026
+- **Anstoß:** Claudes Deutung von E34 („Pläne werden geschützt, Impulse nicht“). Der Owner hat daraus die Funktion entwickelt.
+- **Alternativen (Owner):**
+  - (a) eine Mitteilung in dem Moment, in dem du TikTok, Instagram oder YouTube öffnest
+  - (b) keine Mitteilung, sondern ein Banner vor der Plattform: „Willst du das jetzt wirklich machen?“
+  - dazu eventuell die Kopplung mit einem App-Blocker
+- **Stand:** (b) bevorzugt, aber vorläufig. Offen sind die technische Umsetzbarkeit und der Inhalt des Banners.
+- **Grund (Owner):** Der Nutzen, jetzt in die Lern-App zu wechseln, ist viel größer als der des Scrollens: keine verschwendete Zeit, du lernst sogar etwas, und du schadest deiner psychischen Gesundheit nicht durch Doomscrolling.
+- **Abgleich mit dem Funktionskonzept:** Einen App-Blocker gibt es weder in der Spezifikation noch in den Issues. Er wäre eine neue Funktion.
+- **Technik (Claudes Kenntnisstand, ungeprüft):** Auf dem iPhone geht das über Apples Bildschirmzeit-Schnittstelle (Family Controls). Die App kann damit andere Apps abschirmen und einen eigenen Bildschirm mit Text und zwei Knöpfen davor zeigen. Für die Veröffentlichung braucht es eine Freigabe von Apple. Grenze: Aus diesem Bildschirm heraus lässt sich die Lern-App nicht direkt öffnen, nur über einen Umweg, etwa eine Mitteilung. Auf dem Mac ist es eingeschränkter, im Browser gar nicht möglich. Vor einer Entscheidung braucht es einen kleinen technischen Versuch.
+- **Spannung aus der Prüfung:** Die Begründung oben ist ein guter Grund für die **Funktion**. Als **Text im Banner** stößt sie an Attribut 2 („urteilt nicht“), an „Taten statt Worte“ (E32) und an E19 (nichts behaupten, was sich nicht belegen lässt). Siehe MARKENKERN §4.
+
 ---
 
 ## Offen für spätere Phasen
