@@ -251,7 +251,16 @@ Hier steht jede Entscheidung aus dem [Design-Prozess](DESIGN-FAHRPLAN.md) zusamm
 - **Grund (Owner):** Der Nutzen, jetzt in die Lern-App zu wechseln, ist viel größer als der des Scrollens: keine verschwendete Zeit, du lernst sogar etwas, und du schadest deiner psychischen Gesundheit nicht durch Doomscrolling.
 - **Abgleich mit dem Funktionskonzept:** Einen App-Blocker gibt es weder in der Spezifikation noch in den Issues. Er wäre eine neue Funktion.
 - **Technik (Claudes Kenntnisstand, ungeprüft):** Auf dem iPhone geht das über Apples Bildschirmzeit-Schnittstelle (Family Controls). Die App kann damit andere Apps abschirmen und einen eigenen Bildschirm mit Text und zwei Knöpfen davor zeigen. Für die Veröffentlichung braucht es eine Freigabe von Apple. Grenze: Aus diesem Bildschirm heraus lässt sich die Lern-App nicht direkt öffnen, nur über einen Umweg, etwa eine Mitteilung. Auf dem Mac ist es eingeschränkter, im Browser gar nicht möglich. Vor einer Entscheidung braucht es einen kleinen technischen Versuch.
-- **Spannung aus der Prüfung:** Die Begründung oben ist ein guter Grund für die **Funktion**. Als **Text im Banner** stößt sie an Attribut 2 („urteilt nicht“), an „Taten statt Worte“ (E32) und an E19 (nichts behaupten, was sich nicht belegen lässt). Siehe MARKENKERN §4.
+- **Spannung aus der Prüfung:** Die Begründung oben ist ein guter Grund für die **Funktion**. Als **Text im Banner** stößt sie an Attribut 2 („urteilt nicht“), an „Taten statt Worte“ (E32) und an E19 (nichts behaupten, was sich nicht belegen lässt). Siehe MARKENKERN §4. Gelöst durch E36.
+
+### E36 · Was das Banner zeigt ✅
+- **Datum:** 25.11.2026
+- **Alternativen:**
+  - (a) die Begründung als Text: großer Nutzen, keine verschwendete Zeit, Schaden durch Doomscrolling *(Owner, aus E35)*
+  - (b) positiv verpackt: dein Score und eine Lernfrage, ohne TikTok schlechtzureden *(Owner)*
+- **Entscheidung:** (b). Das Banner zeigt deinen Score. Der Baum war nur ein Bild dafür, wie der Score aussieht, ist offen (Phase 4). Dazu kommt eine **Frage** auf den Bildschirm, die du mit wenig Anstrengung beantworten kannst oder die du gerade frisch gelernt hast (Owner: „im Kurzzeitgedächtnis“). Du beantwortest sie im Kopf ohnehin, und danach ist der Weg in die Lern-App nicht mehr weit.
+- **Grund:** passt zum Charakter. Er redet TikTok nicht schlecht (Attribut 2), er handelt statt zu argumentieren (E32), und die Wahl bleibt bei dir (Attribut 1).
+- **Merke:** Für die Frage gilt hier „leicht“ vor „fordernd“, anders als am Schreibtisch (E9). Ziel ist an dieser Stelle der Wechsel, nicht die Lernleistung.
 
 ---
 

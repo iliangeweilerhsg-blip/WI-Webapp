@@ -192,7 +192,20 @@ Nicht bewusst weggelassen, er wusste nur nicht, wie er sie umschreiben soll.
 
 *Hintergrund:* Genau so arbeitet die App *one sec*. Sie schiebt vor Instagram oder TikTok eine kurze Pause mit einer Frage. In einer Studie wurden die Apps danach in gut einem Drittel der Fälle gar nicht mehr geöffnet, und nach sechs Wochen sank die Zahl der Öffnungen deutlich (Grüning, Riedel & Lorenz-Spreen 2023, PNAS). Wirksam war dort die **Reibung** selbst, also die kurze Pause und die Frage, keine Argumente.
 
-*Spannung aus der Prüfung (offen):* Die Begründung ist ein guter Grund für die Funktion. Als Text im Banner würde sie aber urteilen („du schadest deiner Gesundheit“), mit Worten statt Taten überzeugen und einen Nutzen behaupten, den die App im Einzelfall nicht belegen kann. Wer sich belehrt fühlt, wehrt sich eher gegen die Botschaft (Reaktanz, Brehm 1966). Wie das Banner mit deinen Attributen zusammenpasst, ist die nächste Frage.
+*Spannung aus der Prüfung (offen):* Die Begründung ist ein guter Grund für die Funktion. Als Text im Banner würde sie aber urteilen („du schadest deiner Gesundheit“), mit Worten statt Taten überzeugen und einen Nutzen behaupten, den die App im Einzelfall nicht belegen kann. Wer sich belehrt fühlt, wehrt sich eher gegen die Botschaft (Reaktanz, Brehm 1966). 
+
+### Was das Banner zeigt ✅ (E36)
+*Owner:* Die Nachricht muss **positiv** verpackt sein, passend zu seiner Persönlichkeit. TikTok wird nicht schlechtgeredet. Das Banner zeigt deinen **Score**. Der Baum war nur ein Bild dafür, wie der Score aussieht, ist noch offen. Dazu steht eine **Frage** auf dem Bildschirm, die du mit wenig Anstrengung beantworten kannst oder die du gerade frisch gelernt hast. Du wirst sie in deinem Kopf auf jeden Fall beantworten, ob du danach auf TikTok gehst oder nicht. Und wenn du das tust, ist der Weg zum Wechsel in die App nicht mehr weit.
+
+*Prüfbar:*
+- Kein Wort gegen TikTok oder gegen dich. Kein Urteil, keine Behauptung über Schaden oder Nutzen.
+- Die Frage ist in wenigen Sekunden im Kopf lösbar.
+- Die Wahl bleibt sichtbar bei dir.
+
+*Hintergrund:*
+- **Kleiner erster Schritt:** Wer einer kleinen Bitte nachkommt, folgt eher einer größeren (Fuß-in-der-Tür, Freedman & Fraser 1966). Nach Fogg senkt eine leichte Frage die Hürde.
+- **Angefangenes will man beenden:** Unterbrochene Aufgaben nimmt man gern wieder auf (Ovsiankina 1928). Eine offene Frage zieht den Kopf mit.
+- **Auch der „verlorene“ Fall ist ein Gewinn:** Schon das Beantworten im Kopf ist Abrufübung und stärkt das Gedächtnis (Testeffekt, Roediger & Karpicke 2006). Selbst wenn du danach scrollst, hast du gelernt. Das passt zu E15: Erfolg ist relativ.
 
 ### Noch zu klären in 1.4
 - Was passiert, wenn du eine Mitteilung ignorierst?
