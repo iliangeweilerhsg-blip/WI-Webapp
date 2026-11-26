@@ -12,6 +12,7 @@ Status: AKTIV im Pilot. Erster Schritt: Leitbild-Gespräch (ARBEITSSTRUKTUR §11
 - Suche zuletzt verbessert (Review #401, Zeitlimit mit 503 `search_timeout`).
 
 ## Läuft
+- Leitbild-Gespräch mit dem Architekten. Arbeitsstand in [GESAMTBILD.md](../../GESAMTBILD.md) und [LERNGRUNDLAGEN.md](../../LERNGRUNDLAGEN.md), noch nicht freigegeben.
 - #324 – Restpunkte zu Konzepten, Inbox und Netz-Wächter (ohne H-3, das gehört zu vorlesung).
 - #334 – Suche, Leistung. Erledigt durch #398 und #401, Rest ist optional.
 
