@@ -189,25 +189,38 @@ Das ist der wichtigste Befund für O12.
 ### 1.7 Verbindungen messen (zu O30 bis O34, GESAMTBILD §10)
 
 **W28 · Inhalte und Beziehungen werden getrennt gespeichert**
-- **Befund, Gehirn:** Ob einem etwas bekannt vorkommt, hängt eher an Arealen rund um den Hippocampus. Das Verbinden von Inhalten hängt am Hippocampus selbst. Quellen: Theorie des relationalen Gedächtnisses (Eichenbaum & Cohen) ○, Davachi (2006) ○.
-- **Befund, Verhalten:** Ältere Menschen behalten einzelne Inhalte oft gut, verlieren aber, was zusammengehörte. Quelle: Naveh-Benjamin (2000) ○.
+- **Befund, Gehirn:** Ob einem etwas bekannt vorkommt, hängt eher an Arealen rund um den Hippocampus. Das Verbinden von Inhalten hängt am Hippocampus selbst. Quellen: Eichenbaum & Cohen (2001), *From Conditioning to Conscious Recollection*, Oxford University Press ✔. Davachi (2006), *Current Opinion in Neurobiology* ✔.
+- **Grenze:** Die Trennung ist nicht sauber. Spätere Befunde (Staresina & Davachi) zeigen Überschneidungen.
+- **Befund, Verhalten:** Ältere Menschen behalten einzelne Inhalte oft gut, verlieren aber, was zusammengehörte. Quelle: Naveh-Benjamin (2000), *JEP: LMC* 26(5) ✔. Die Befunde stammen aus dem Vergleich von Jung und Alt, nicht von Studierenden.
 - **Folgerung:** Wissen über Einzelinhalte und Wissen über Beziehungen können auseinanderfallen. Eine Verbindung braucht deshalb eigene Werte (A7, O30).
 
 **W29 · Vertrautheit und echtes Erinnern**
-- **Befund:** Wiedererkennen kann auf bloßer Vertrautheit beruhen, ohne dass man sich wirklich erinnert. Quelle: Yonelinas (2002) ○.
+- **Befund:** Wiedererkennen kann auf bloßer Vertrautheit beruhen, ohne dass man sich wirklich erinnert. Quelle: Yonelinas (2002), *Journal of Memory and Language* 46(3) ✔.
+- **Grenze:** Das Zwei-Prozess-Modell hat Gegenmodelle.
 - **Folgerung:** Fragen der Art „Gehören A und B zusammen?“ (Stufe 2) sagen wenig über die Verbindung.
 
 **W30 · Selbst bemerken, dass etwas passt**
-- **Befund:** Ohne Hinweis nutzten nur wenige Teilnehmer eine passende Analogie, die sie kurz vorher gelesen hatten. Mit Hinweis gelang es fast allen. Quelle: Gick & Holyoak (1980) ○.
+- **Befund:** Ohne Hinweis nutzten nur wenige Teilnehmer eine passende Analogie, die sie kurz vorher gelesen hatten. Mit Hinweis gelang es den meisten. Quelle: Gick & Holyoak (1980), *Cognitive Psychology* 12(3) ✔.
+- **Offen:** Die genauen Prozentzahlen müssen im Original geprüft werden. Genannt werden etwa 10 % ohne und 75 % mit Hinweis ○.
+- **Grenze:** Der Effekt hängt davon ab, wie ähnlich die Geschichten sind.
 - **Folgerung:** Eine Verbindung auf Nachfrage zu erklären (Stufe 4) ist etwas anderes, als sie von selbst zu bemerken (Stufe 5). Ein Hinweis senkt die Stufe (F4).
 
 **W31 · Verbindungen erschließen**
-- **Befund:** Wer A–B und B–C gelernt hat und daraus A–C schließt, zeigt ein zusammengewachsenes Wissen. Beteiligt sind Hippocampus und präfrontaler Kortex. Quellen: Zeithamova & Preston (2010) ○, Schlichting & Preston (2015) ○.
-- **Befund, Schlaf:** Solche Schlüsse zeigten sich verstärkt nach Zeit und Schlaf. Quelle: Ellenbogen u. a. (2007) ○.
+- **Befund:** Wer A–B und B–C gelernt hat und daraus A–C schließt, zeigt ein zusammengewachsenes Wissen. Beteiligt sind Hippocampus und präfrontaler Kortex. Quellen:
+  - Zeithamova & Preston (2010), *Journal of Neuroscience* 30(44) ✔
+  - Schlichting & Preston (2015), *Current Opinion in Behavioral Sciences* 1, Übersichtsarbeit ✔. Dort wird auch genannt, dass Integration etwas kostet: Einzelne Erinnerungen werden weniger genau.
+- **Befund, Schlaf:** Ellenbogen u. a. (2007), *PNAS* 104(18) ✔.
+  - 56 Teilnehmer konnten nach 20 Minuten noch keine Schlüsse ziehen, sie lagen auf Zufallsniveau. Nach 12 bis 24 Stunden gelang es ihnen deutlich.
+  - Schlaf half zusätzlich nur bei der entferntesten Beziehung.
+  - **Grenze:** kleine Stichprobe, eine einzige Symbolaufgabe, kein Vorlesungsstoff.
 - **Folgerung:** Stufe 6 ist der stärkste Beleg für das Netz im Kopf. Es kann sinnvoll sein, Aufgaben dieser Art erst mit Abstand zu stellen.
 
 **W32 · Gemischt üben heißt das Verfahren wählen**
-- **Befund:** Gemischte Mathe-Aufgaben verbessern das Lernen, auch in echten Schulklassen. Ein Grund: Man muss selbst erkennen, welches Verfahren passt, statt es aus dem Kapitel abzulesen. Quellen: Rohrer & Taylor (2007) ○, Rohrer, Dedrick & Stershic (2015) ○.
+- **Befund:** Gemischte Mathe-Aufgaben verbessern das Lernen, auch in echten Schulklassen. Quellen:
+  - Rohrer & Taylor (2007), *Instructional Science* 35 ✔
+  - Rohrer, Dedrick & Stershic (2015), *Journal of Educational Psychology* 107(3) ✔: 126 Siebtklässler über etwa drei Monate. Der Vorteil betrug d = 0,42 nach einem Tag und d = 0,79 nach 30 Tagen.
+- **Deutung der Autoren:** Man muss selbst erkennen, welches Verfahren passt, statt es aus dem Kapitel abzulesen. Im Original ist das noch nicht nachgelesen ○.
+- **Grenze:** Belegt ist es für Mathematik, nicht für Vorlesungsstoff allgemein.
 - **Folgerung:** Das stützt O31 und O12 genauer als W10. Entscheidend ist, dass die Aufgabe das Thema nicht verrät, nicht dass gemischt wird.
 
 **W33 · Zahlen statt Etiketten** (methodisch, Claude)
@@ -322,4 +335,5 @@ Jeder Baustein nennt seine Aufgabe, den Kandidaten, warum er passt, wo er schwac
 - W21: Carpenter & Toftness (2017), Wirkung auf nicht vorab gefragten Stoff
 - W23: Quelle des FSRS-Gedächtnismodells
 - W26: welche Arbeit von Deci und Ryan
-- W28 bis W32: Prüfung läuft (27.11.2026)
+- W30: Prozentzahlen bei Gick & Holyoak (1980) im Original
+- W32: wie die Autoren den Mechanismus bei Rohrer u. a. (2015) begründen
