@@ -83,6 +83,7 @@ Wörtliche oder eng geordnete Aussagen. Wird etwas geändert, bleibt die alte Fa
 | O11 | Wir arbeiten mit Erwartungswerten: Wann vergesse ich wahrscheinlich was? Welche Tagessituation ist gerade? Welche Vorlesungen hatte ich heute? Wann brauche ich es wieder? | G |
 | O12 | Gelernt wird in verknüpften Themengebieten, nicht in Blöcken und Modulen. Verknüpfungen abzufragen steigert die Leistung, auch wenn die Frage nicht genau das Thema trifft. | G |
 | O31 | Eine Verbindung sitzt ab der Stufe, auf der man in einer themenübergreifenden Aufgabe **selbst** darauf kommt, welche Themen gebraucht werden („erst das, dann das andere“), und die Aufgabe dann lösen kann. | G |
+| O36 | Wer in einer Aufgabe die richtigen Themen erkennt, aber an der Ausführung scheitert: Die Verbindung sitzt. Am tiefsten sitzt sie aber erst, wenn man die Aufgabe auch lösen kann, weil sie dann mit der Problemlösung verknüpft ist. *These, Befundlage in §10.4.* | G (27.11.) |
 | O32 | Kein Etikett wie „beherrscht“, sondern ein **Zahlenwert**. Eine Kategorie ist zu allgemein und kann verfälschen, und darunter leiden besonders die Funktionen, die darauf aufbauen. | G (27.11.) |
 | O33 | Es braucht **verschiedene Bewertungskriterien**, die unterschieden werden, zum Beispiel „Zusammenhang fehlt“ gegenüber „Aufgabenlösung“. | G (27.11.) |
 | O34 | Zum Konzept der verschiedenen Lernsituationen gehört: Je nach Situation kann auch **einfach nur die Abfrage** wichtig sein. | G (27.11.) |
@@ -410,3 +411,16 @@ Einzelne Inhalte und Beziehungen zwischen Inhalten speichert das Gedächtnis zum
 | F9 | Aufgaben auf Stufe 5 sind teuer, weil sie Zeit, eine KI-Bewertung des Lösungswegs und gute Aufgaben brauchen. Quellen sind Übungsblätter, Altklausuren und von der KI erzeugte Fälle mit Beleg und prüfbarem Lösungsweg (LP8). Der Wert auf Stufe 5 beruht deshalb auf wenigen Ereignissen, und seine Unsicherheit muss sichtbar bleiben. | Claude |
 | F10 | Auch Verbindungen werden vergessen. Jeder Wert braucht eine zeitliche Entwicklung wie FSRS (K1), sonst veraltet er unbemerkt. | Claude |
 | ~~F0~~ | ~~„Beherrscht“ als Status erst über Stufe 5~~ | ⛔ ersetzt durch F1 (O32) |
+
+### 10.4 These: Erst das Lösen verankert die Verbindung am tiefsten (Owner, O36; geprüft am 27.11.)
+
+**Befundlage** (LERNGRUNDLAGEN W34 bis W42)
+- Keine Studie prüft die These direkt.
+- **Indirekt dafür:** Problemlösen baut Wissen zu Handlungsregeln um (W34). Experten ordnen nach Prinzipien (W35). Beziehung und Einzelheit zusammen werden am besten behalten (W36). Erst probieren, dann erklärt bekommen fördert den Transfer (W37).
+- **Einschränkend:** „Tiefe“ lässt sich nur über das Behalten messen (W38). Der Gewinn kommt vor allem aus Abruf und Rückmeldung (W39). Auch ein Fehlschlag mit Rückmeldung hilft (W40). Anfänger lernen besser aus Lösungsbeispielen (W41).
+
+| # | Folgerung | Stand |
+|---|---|---|
+| F11 | Die These wird **an deinen eigenen Daten geprüft**, nicht angenommen. Verglichen wird, wie lange eine Verbindung behalten wird nach (1) erkannt und gelöst, (2) erkannt, gescheitert und mit Rückmeldung zum eigenen Aha geführt, (3) nur erklärt (Stufe 4). | Claude |
+| F12 | Ein Fehlschlag mit guter Rückmeldung wird nicht automatisch schwächer gezählt als ein Erfolg. Wie viel er zählt, entscheiden die Daten aus F11. Das passt zur Fehlerreaktion in E27. | Claude |
+| F13 | **Spannung:** Anfänger lernen aus Lösungsbeispielen besser (W41). E29 sagt aber „Hilfen sind Hinweise, nie Lösungen“. Offen ist, ob ein durchgerechnetes Beispiel *vor* der eigenen Aufgabe mit E29 vereinbar ist. | offen, Frage an den Owner |

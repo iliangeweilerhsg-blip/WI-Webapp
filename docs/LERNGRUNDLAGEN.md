@@ -230,6 +230,57 @@ Das ist der wichtigste Befund für O12.
   - Eine Vorhersage als Wahrscheinlichkeit lässt sich an der Wirklichkeit prüfen (Kalibrierung, Z6), ein Etikett nicht.
   - Das stützt O32.
 
+### 1.8 Verankert das Lösen einer Aufgabe die Verbindung am tiefsten? (zu O36)
+
+Für die These gibt es **keine Studie, die sie direkt prüft**. Die folgenden Befunde stützen sie indirekt oder schränken sie ein. Bei W34 bis W42 ist die Angabe der Quelle jeweils geprüft (✔). Die Kernbefunde stammen aus Abstracts und Sekundärquellen, die Originale sind nicht gelesen.
+
+**Dafür, indirekt**
+
+**W34 · Wissen wird durch Anwenden umgebaut**
+- **Befund:** Durch Problemlösen wird deklaratives Wissen zu Handlungsregeln kompiliert, etwa „wenn diese Lage, dann dieses Verfahren“. Quelle: Anderson (1982), *Psychological Review* 89(4) ✔.
+- **Grenze:** Das ist eine Theorie des Fertigkeitserwerbs, belegt vor allem an Geometriebeweisen. Dass dadurch auch die Verbindung im Gedächtnis stärker wird, folgt daraus nicht.
+
+**W35 · Experten ordnen nach Prinzipien**
+- **Befund:** Experten ordnen Aufgaben nach dem zugrunde liegenden Prinzip, Anfänger nach Oberflächenmerkmalen. Quelle: Chi, Feltovich & Glaser (1981), *Cognitive Science* 5(2) ✔.
+- **Grenze:** Der Befund ist korrelativ, mit 8 gegen 8 Personen. Er zeigt nicht, dass das Problemlösen diese Ordnung erzeugt.
+
+**W36 · Beziehung und Einzelheit zusammen**
+- **Befund:** Wer sowohl Gemeinsamkeiten als auch Besonderheiten verarbeitet, erinnert sich am besten. Quelle: Hunt & Einstein (1981), *JVLVB* 20(5) ✔.
+- **Grenze:** Gezeigt an Wortlisten, nicht am Problemlösen.
+
+**W37 · Erst probieren, dann erklärt bekommen**
+- **Befund:** Erst selbst an einem Problem zu arbeiten und danach die Erklärung zu bekommen, verbessert Verständnis und Transfer. Quellen:
+  - Kapur (2008, 2016) ✔
+  - Meta-Analyse Sinha & Kapur (2021), *Review of Educational Research* ✔: 53 Studien, g = 0,37 bis 0,58, wenn die Prinzipien eingehalten wurden
+- **Grenze:** Belegt ist das für Mathematik und Naturwissenschaften. Das Scheitern hilft nur, wenn danach die Erklärung folgt.
+
+**Einschränkend oder dagegen**
+
+**W38 · „Tiefe“ ist schwer zu messen**
+- **Befund:** Inhaltliche Verarbeitung wird besser behalten als oberflächliche. Quelle: Craik & Lockhart (1972), *JVLVB* 11(6) ✔.
+- **Kritik:** „Tiefe“ wird dabei über das spätere Behalten definiert, ein Maß unabhängig davon gibt es nicht. Quelle: Baddeley (1978), *Psychological Review* 85 ✔.
+- **Folgerung:** Die Aussage „das sitzt am tiefsten“ prüfen wir am besten über das Behalten über die Zeit. Das Wort „tief“ selbst ist kein Beleg.
+
+**W39 · Der Gewinn kommt aus Abruf und Rückmeldung**
+- **Befund:** Testen schlägt Wiederlesen mit g ≈ 0,50. Rückmeldung verstärkt den Effekt, und freier Abruf wirkt stärker als Wiedererkennen. Quelle: Rowland (2014), *Psychological Bulletin* 140(6) ✔.
+- **Offen:** Ob der Erfolg beim ersten Abruf den Effekt beeinflusst, ist nicht geprüft.
+
+**W40 · Auch ein gescheiterter Versuch hilft**
+- **Befund:** Wer vergeblich versucht, eine Antwort zu finden, und danach die richtige bekommt, lernt sie besser als ohne den Versuch. Quelle: Kornell, Hays & Bjork (2009), *JEP: LMC* 35(4) ✔.
+- **Befund:** Fehler, die man mit großer Sicherheit gemacht hat, werden nach einer Rückmeldung besonders gut korrigiert (Hyperkorrektur). Quelle: Butterfield & Metcalfe (2001), *JEP: LMC* 27(6) ✔.
+- **Grenze:** Gezeigt an Fakten, Wortpaaren und Allgemeinwissen. Ohne Rückmeldung entsteht kein Nutzen.
+
+**W41 · Anfänger lernen besser aus Lösungsbeispielen**
+- **Befund:** Anfänger lernen aus durchgerechneten Beispielen schneller und besser als aus selbst gelösten Aufgaben. Quelle: Sweller & Cooper (1985), *Cognition and Instruction* 2(1) ✔.
+- **Grenze:** Mit Vorwissen kehrt sich der Vorteil um (W16).
+
+**W42 · Zusammenfassung**
+- **Gestützt:** Anwenden mit Rückmeldung stärkt eine Verbindung, wenn genug Vorwissen da ist.
+- **Nicht gestützt:**
+  - dass sie *erst* durch das Lösen am tiefsten sitzt
+  - dass das an der „Verknüpfung mit dem Problemlösen“ liegt
+- **Dagegen spricht:** Ein Fehlschlag mit guter Rückmeldung kann ebenso viel bringen (W37, W40).
+
 ---
 
 ## 2. Was daraus für die Leitgedanken folgt
