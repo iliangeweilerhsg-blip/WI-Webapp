@@ -83,6 +83,9 @@ Wörtliche oder eng geordnete Aussagen. Wird etwas geändert, bleibt die alte Fa
 | O11 | Wir arbeiten mit Erwartungswerten: Wann vergesse ich wahrscheinlich was? Welche Tagessituation ist gerade? Welche Vorlesungen hatte ich heute? Wann brauche ich es wieder? | G |
 | O12 | Gelernt wird in verknüpften Themengebieten, nicht in Blöcken und Modulen. Verknüpfungen abzufragen steigert die Leistung, auch wenn die Frage nicht genau das Thema trifft. | G |
 | O31 | Eine Verbindung sitzt ab der Stufe, auf der man in einer themenübergreifenden Aufgabe **selbst** darauf kommt, welche Themen gebraucht werden („erst das, dann das andere“), und die Aufgabe dann lösen kann. | G |
+| O32 | Kein Etikett wie „beherrscht“, sondern ein **Zahlenwert**. Eine Kategorie ist zu allgemein und kann verfälschen, und darunter leiden besonders die Funktionen, die darauf aufbauen. | G (27.11.) |
+| O33 | Es braucht **verschiedene Bewertungskriterien**, die unterschieden werden, zum Beispiel „Zusammenhang fehlt“ gegenüber „Aufgabenlösung“. | G (27.11.) |
+| O34 | Zum Konzept der verschiedenen Lernsituationen gehört: Je nach Situation kann auch **einfach nur die Abfrage** wichtig sein. | G (27.11.) |
 | O30 | Ob eine Verbindung sitzt, zeigt sich auf zwei Arten, und die eine sagt deutlich mehr als die andere. Aussagekräftig ist eine Frage, die zwei benachbarte Informationen verknüpft. Zwei Dinge einzeln zu verstehen, die nebeneinanderstehen, beweist dagegen nicht in jedem Fall, dass man die Verbindung beherrscht. | G |
 
 ### Der Begleiter und die Situationen
@@ -109,6 +112,7 @@ Wörtliche oder eng geordnete Aussagen. Wird etwas geändert, bleibt die alte Fa
 | # | Aussage | Quelle |
 |---|---|---|
 | O13 | Begründen statt auswählen. Algorithmen werden hergeleitet und mit Konzepten belegt, die psychologisch tragen und auf Lernstrategien anwendbar sind. Ein funktionierendes Produkt geht vor schnellem Fertigwerden. Das Gesamtprodukt bleibt im Blick. | G |
+| O35 | Alles, was im Gespräch besprochen wird, wird festgehalten, auch die Herleitungen und Zwischenergebnisse (§10). | G (27.11.) |
 
 ---
 
@@ -145,7 +149,7 @@ Jede Anforderung nennt, aus welchen Owner-Aussagen sie folgt. **Stand** heißt, 
 ### 4.2 Lernstand (Bereich lernen)
 | # | Anforderung | aus | Stand |
 |---|---|---|---|
-| A7 | **Verbindungen haben einen eigenen Lernstand**, nicht nur Konzepte. | O6 | fehlt. Die Kartenart `relation` (Stufe 4) ist spezifiziert, aber ohne Stand an der Verbindung und nicht gebaut |
+| A7 | **Verbindungen haben einen eigenen Lernstand**, nicht nur Konzepte. Er besteht aus **mehreren Zahlenwerten**, einem je Kriterium, jeweils mit Unsicherheit. Eine Kategorie ist er nicht (§10). | O6, O30 bis O33 | fehlt. Die Kartenart `relation` (Stufe 4) ist spezifiziert, aber ohne Stand an der Verbindung und nicht gebaut |
 | A8 | Ein Lernereignis kann mehrere Konzepte und Verbindungen betreffen. Eine Verbindungsaufgabe wirkt auch auf die beteiligten Konzepte, und das Modell bildet das ab. Die Forschung knüpft das an Bedingungen (W2), deshalb ist offen, wie stark diese Wirkung ist (Offene Frage 2). | O12 | fehlt. FSRS behandelt jede Karte unabhängig |
 | A9 | Der Lernstand trennt **Erinnern** von **Verstehen und Anwenden**. | O7, E9 | teilweise: Stufen 1–4 mit Deckeln in Mastery (06 §2.1), nicht gebaut |
 | A10 | **Hilfe** wird im Lernstand und im Feedback getrennt erfasst. Eine Lösung mit Hinweis zählt anders als eine ohne. | O18 | fehlt |
@@ -347,7 +351,10 @@ Diese Punkte werden nicht hier entschieden, sondern im Gespräch.
 
 Eine nach der anderen. Jede wird begründet beantwortet, nicht ausgewählt (O13).
 
-1. Was heißt es, **eine Verbindung zu können**? Was genau soll ihr Lernstand messen?
+1. ~~Was heißt es, **eine Verbindung zu können**?~~ Im Kern beantwortet durch O30 bis O34, siehe §10. Offen sind noch die Fragen 1a bis 1c.
+   - 1a. Welche Kriterien genau, und gelten für einzelne Konzepte dieselben?
+   - 1b. In welcher Situation ist nur die Abfrage wichtig, und wie gewichtet jede Situation die Kriterien?
+   - 1c. Wie wird aus mehreren Zahlen eine Anzeige, ohne dass doch wieder ein Etikett entsteht?
 2. Wie stark wirkt eine Verbindungsaufgabe auf die beteiligten Konzepte, und **woran prüfen wir das** an deinen eigenen Daten?
 3. Woran erkennt die App die **Situation**, ohne dich bei jedem Öffnen zu fragen?
 4. Wie misst die App, ob eine Aufgabe **im Flow** lag?
@@ -364,3 +371,42 @@ Eine nach der anderen. Jede wird begründet beantwortet, nicht ausgewählt (O13)
 | 26.11.2026 | O1 bis O13 gesagt. Persönliche Verbindungen sind freiwillig und kommen zusätzlich (O5). Arbeitsweise O13. Das Design-Gespräch ist als Quelle eingeflossen. **Noch unbestätigt:** dass die KI nie persönliche Verbindungen vorschlägt (A4). Claude hat das so zurückgespiegelt, der Owner hat es weder bestätigt noch verworfen. |
 | 26.11.2026 | Offene Frage 1 begonnen: O30. Claude hat Stufen der Aussagekraft für Verbindungsaufgaben begründet. Die Belege aus der Gedächtnisforschung sind noch nicht geprüft und stehen deshalb noch nicht in `LERNGRUNDLAGEN.md`. |
 | 26.11.2026 | Offene Frage 1 im Kern beantwortet: O31. Offen ist noch, ob das Erkennen allein schon für die Verbindung zählt, wenn die Ausführung scheitert. |
+| 27.11.2026 | O32 bis O35. Der Lernstand besteht aus Zahlen statt Etiketten, aus mehreren Kriterien, gewichtet je nach Situation. Damit ist auch die Frage vom Vortag beantwortet: Das Erkennen zählt für die Verbindung, die Ausführung für das Konzept (§10.3). Claudes Vorschlag, „beherrscht“ als Status erst ab Stufe 5 zu vergeben, ist ersetzt durch O32. |
+
+## 10. Ergebnisse aus dem Gespräch
+
+Hier steht, was im Gespräch hergeleitet wurde (O35). **Owner** heißt, der Owner hat es gesagt oder bestätigt. **Claude** heißt, Claude hat es begründet und der Owner hat es noch nicht ausdrücklich bestätigt. Die Quellen stehen in `LERNGRUNDLAGEN.md` §1.7, dort ist auch vermerkt, was noch ungeprüft ist.
+
+### 10.1 Woran man eine Verbindung erkennt (Claude, 26.11.)
+
+Einzelne Inhalte und Beziehungen zwischen Inhalten speichert das Gedächtnis zum Teil getrennt (W28). Deshalb beweist es nichts über die Verbindung, zwei Dinge einzeln zu können (Owner, O30). Wie aussagekräftig eine Aufgabe ist, hängt davon ab, **wie viel die Frage schon verrät**:
+
+| Stufe | Aufgabe | Was die Frage verrät | Was sie zeigt |
+|---|---|---|---|
+| 1 | beide Dinge einzeln können | alles | nichts über die Verbindung |
+| 2 | erkennen, dass A und B zusammengehören | beide Dinge und die Frage nach der Verbindung | wenig, denn Raten und Vertrautheit reichen oft (W29) |
+| 3 | zu A die Verbindung B selbst finden | A | *dass* es die Verbindung gibt |
+| 4 | erklären, warum A und B zusammenhängen | beide Dinge | Verständnis, wenn man gefragt wird |
+| 5 | Aufgabe lösen, die A und B braucht, ohne sie zu nennen | nichts | Verbindung selbst bemerken und anwenden (W30) |
+| 6 | eine nie gelernte Verbindung A–C über B erschließen | nichts | Wissen ist zu einem Netz zusammengewachsen (W31) |
+
+**Owner, O31:** Eine Verbindung sitzt ab Stufe 5.
+
+### 10.2 Warum Stufe 5 der richtige Maßstab ist (Claude, 26.11.)
+- **Blockweises Üben verrät das Thema.** Beim Lernen nach Kapiteln sagt das Kapitel, welches Verfahren dran ist. Gemischtes Üben zwingt dazu, das Verfahren selbst zu wählen (W32). Das ist die Fähigkeit aus O31. Es gibt O12 („themenübergreifend statt in Modulen“) eine schärfere Begründung als das Mischen allein (W10).
+- **Die Klausur fragt so.** Klausuraufgaben nennen selten das Thema (W11).
+
+### 10.3 Folgerungen
+| # | Folgerung | Stand |
+|---|---|---|
+| F1 | Der Lernstand einer Verbindung ist **kein Etikett**, sondern eine Reihe von Zahlenwerten, einer je Kriterium, mit sichtbarer Unsicherheit. | Owner (O32) |
+| F2 | Die Kriterien werden getrennt. Mindestens **Zusammenhang** (Verbindung erkannt) und **Aufgabenlösung** (ausgeführt) sind auseinanderzuhalten. | Owner (O33) |
+| F3 | Eine themenübergreifende Aufgabe wird **in zwei Teilen** bewertet. Das **Erkennen** der nötigen Themen zählt für die Verbindung, die **Ausführung** für das jeweilige Konzept. Sonst wird der Fehler dem Falschen zugeschrieben. Das passt zur Fehlerstelle aus E27 und zu den Fehlertypen der Spezifikation („Voraussetzung fehlt“, „Verwechslung“, 03 `error_record`). | Claude, folgt aus O33 |
+| F4 | **Ein Hinweis senkt die Stufe.** Verrät der Begleiter die Verbindung, etwa mit „Denk an X“, zählt die Antwort für Stufe 4, nicht 5. | Claude, folgt aus O18 und E29 |
+| F5 | **Jede Aufgabenart liefert Belege für bestimmte Kriterien**, und zwar unterschiedlich stark. Eine Antwort auf Stufe 2 sagt über die Verbindung wenig, eine auf Stufe 5 viel. | Claude |
+| F6 | **Je Situation zählen andere Kriterien.** In manchen Situationen ist nur die Abfrage wichtig. Jede Funktion liest den Wert, den sie braucht: Die Auswahl im Bett braucht den Abrufwert, die Klausur-Readiness braucht Erkennen und Lösen. | Owner (O34), Ausgestaltung offen (Frage 1b) |
+| F7 | Bett, Bahn und Banner liefern höchstens Stufe 3. Sie halten Verbindungen frisch und bereiten vor. Belege für Stufe 5 entstehen am Schreibtisch, passend zu E9. | Claude |
+| F8 | Stufe 5 sieht je nach Art der Verbindung anders aus: <br>• *baut auf* und *angewendet in*: Abfolge „erst das, dann das“ <br>• *Gegensatz* und Verwechselbares: entscheiden, welches Konzept hier gilt <br>• *Beispiel für*: ein neues Beispiel selbst einordnen | Claude |
+| F9 | Aufgaben auf Stufe 5 sind teuer, weil sie Zeit, eine KI-Bewertung des Lösungswegs und gute Aufgaben brauchen. Quellen sind Übungsblätter, Altklausuren und von der KI erzeugte Fälle mit Beleg und prüfbarem Lösungsweg (LP8). Der Wert auf Stufe 5 beruht deshalb auf wenigen Ereignissen, und seine Unsicherheit muss sichtbar bleiben. | Claude |
+| F10 | Auch Verbindungen werden vergessen. Jeder Wert braucht eine zeitliche Entwicklung wie FSRS (K1), sonst veraltet er unbemerkt. | Claude |
+| ~~F0~~ | ~~„Beherrscht“ als Status erst über Stufe 5~~ | ⛔ ersetzt durch F1 (O32) |

@@ -186,6 +186,37 @@ Das ist der wichtigste Befund für O12.
 - **Grenze:** Korrelative Felddaten, der Effekt verfliegt schnell.
 - **Folgerung:** Das ist ein Hinweis für den Wiedereinstieg (A28) und eine verfallene Serie (E18).
 
+### 1.7 Verbindungen messen (zu O30 bis O34, GESAMTBILD §10)
+
+**W28 · Inhalte und Beziehungen werden getrennt gespeichert**
+- **Befund, Gehirn:** Ob einem etwas bekannt vorkommt, hängt eher an Arealen rund um den Hippocampus. Das Verbinden von Inhalten hängt am Hippocampus selbst. Quellen: Theorie des relationalen Gedächtnisses (Eichenbaum & Cohen) ○, Davachi (2006) ○.
+- **Befund, Verhalten:** Ältere Menschen behalten einzelne Inhalte oft gut, verlieren aber, was zusammengehörte. Quelle: Naveh-Benjamin (2000) ○.
+- **Folgerung:** Wissen über Einzelinhalte und Wissen über Beziehungen können auseinanderfallen. Eine Verbindung braucht deshalb eigene Werte (A7, O30).
+
+**W29 · Vertrautheit und echtes Erinnern**
+- **Befund:** Wiedererkennen kann auf bloßer Vertrautheit beruhen, ohne dass man sich wirklich erinnert. Quelle: Yonelinas (2002) ○.
+- **Folgerung:** Fragen der Art „Gehören A und B zusammen?“ (Stufe 2) sagen wenig über die Verbindung.
+
+**W30 · Selbst bemerken, dass etwas passt**
+- **Befund:** Ohne Hinweis nutzten nur wenige Teilnehmer eine passende Analogie, die sie kurz vorher gelesen hatten. Mit Hinweis gelang es fast allen. Quelle: Gick & Holyoak (1980) ○.
+- **Folgerung:** Eine Verbindung auf Nachfrage zu erklären (Stufe 4) ist etwas anderes, als sie von selbst zu bemerken (Stufe 5). Ein Hinweis senkt die Stufe (F4).
+
+**W31 · Verbindungen erschließen**
+- **Befund:** Wer A–B und B–C gelernt hat und daraus A–C schließt, zeigt ein zusammengewachsenes Wissen. Beteiligt sind Hippocampus und präfrontaler Kortex. Quellen: Zeithamova & Preston (2010) ○, Schlichting & Preston (2015) ○.
+- **Befund, Schlaf:** Solche Schlüsse zeigten sich verstärkt nach Zeit und Schlaf. Quelle: Ellenbogen u. a. (2007) ○.
+- **Folgerung:** Stufe 6 ist der stärkste Beleg für das Netz im Kopf. Es kann sinnvoll sein, Aufgaben dieser Art erst mit Abstand zu stellen.
+
+**W32 · Gemischt üben heißt das Verfahren wählen**
+- **Befund:** Gemischte Mathe-Aufgaben verbessern das Lernen, auch in echten Schulklassen. Ein Grund: Man muss selbst erkennen, welches Verfahren passt, statt es aus dem Kapitel abzulesen. Quellen: Rohrer & Taylor (2007) ○, Rohrer, Dedrick & Stershic (2015) ○.
+- **Folgerung:** Das stützt O31 und O12 genauer als W10. Entscheidend ist, dass die Aufgabe das Thema nicht verrät, nicht dass gemischt wird.
+
+**W33 · Zahlen statt Etiketten** (methodisch, Claude)
+- **Befund:** Ein Etikett wie „beherrscht“ ist ein Zahlenwert mit einer Schwelle. Zweierlei geht dabei verloren: wie weit man von der Schwelle entfernt ist, und wie sicher die Einschätzung ist.
+- **Folgerung:**
+  - Funktionen, die darauf aufbauen, brauchen den Wert selbst: Auswahl (K5), Readiness, Planer.
+  - Eine Vorhersage als Wahrscheinlichkeit lässt sich an der Wirklichkeit prüfen (Kalibrierung, Z6), ein Etikett nicht.
+  - Das stützt O32.
+
 ---
 
 ## 2. Was daraus für die Leitgedanken folgt
@@ -291,3 +322,4 @@ Jeder Baustein nennt seine Aufgabe, den Kandidaten, warum er passt, wo er schwac
 - W21: Carpenter & Toftness (2017), Wirkung auf nicht vorab gefragten Stoff
 - W23: Quelle des FSRS-Gedächtnismodells
 - W26: welche Arbeit von Deci und Ryan
+- W28 bis W32: Prüfung läuft (27.11.2026)
