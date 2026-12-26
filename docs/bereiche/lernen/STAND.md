@@ -13,7 +13,6 @@ Status: AKTIV im Pilot. Der Owner hat am 26.11.2026 den Pilot mit lernen und wis
 ## Läuft
 - Leitbild-Gespräch mit dem Architekten. Arbeitsstand in [GESAMTBILD.md](../../GESAMTBILD.md) und [LERNGRUNDLAGEN.md](../../LERNGRUNDLAGEN.md), noch nicht freigegeben.
 
-
 ## Fertig seit letzter Übersicht
 - Karten verwalten (F-LRN-16) und Karte von Hand anlegen (B5) im Web.
 

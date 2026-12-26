@@ -23,7 +23,7 @@ Die lernwissenschaftlichen Grundlagen und Algorithmus-Kandidaten stehen in [`LER
 - **G** = Leitbild-Gespräch vom 26.11.2026
 - **E…** = [`ux/DESIGN-ENTSCHEIDUNGEN.md`](ux/DESIGN-ENTSCHEIDUNGEN.md)
 - **MK** = [`ux/MARKENKERN.md`](ux/MARKENKERN.md)
-- **ZL** = Zusammenfassung des Design-Gesprächs zum Lernen (`ux/ZUSAMMENFASSUNG-LERNEN-CHAT.md`, liegt noch nicht im Repo). E34 bis E37 sind dort zitiert, stehen aber noch nicht in `DESIGN-ENTSCHEIDUNGEN.md`.
+- **ZL** = Zusammenfassung des Design-Gesprächs zum Lernen (`ux/ZUSAMMENFASSUNG-LERNEN-CHAT.md`, liegt noch nicht im Repo). E34 bis E37 sind dort zitiert. Ihre Einträge für `DESIGN-ENTSCHEIDUNGEN.md` liegen auf dem Branch `claude/design-abgrenzung` und sind noch nicht auf main.
 
 ---
 
@@ -312,7 +312,7 @@ Quelle für den Baustand: Bestandsaufnahme vom 26.11.2026 aus Spezifikation, `pl
 | **vorlesung** | liefert, was heute drankam (Konzepte, Marker, Zeitpunkte), als Eingang für Situation und Vorbereitung. Vorwissen-Verweis auf Abruf ohne Störung (A24, LP5). |
 | **organisation** | Stundenplan und Moodle als Quelle für Bedarfszeitpunkte (A11), heutige Vorlesungen (A15) und Folien vorab (A23). |
 | **plattform** | iPhone (A29), offline mobil (A30), lokale Verhaltensdaten (A31), Mitteilungen (A27), KI-Kosten für die Bewertung offener Antworten (A14). |
-| **gestaltung** | Begleiter, Ton der Rückmeldung (A14), Fortschritt und Serie (A26), Banner (A27), Wiedereinstieg (A28). Die Abgrenzung (MK §4) steht noch aus. |
+| **gestaltung** | Begleiter, Ton der Rückmeldung (A14), Fortschritt und Serie (A26), Banner (A27), Wiedereinstieg (A28). Die Abgrenzung (MK §4) ist in Arbeit: E34 bis E37 liegen auf dem Branch `claude/design-abgrenzung`, offen sind ignorierte Mitteilungen und wofür er nicht lobt. |
 
 ---
 
