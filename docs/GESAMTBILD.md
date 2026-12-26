@@ -23,7 +23,7 @@ Die lernwissenschaftlichen Grundlagen und Algorithmus-Kandidaten stehen in [`LER
 - **G** = Leitbild-Gespräch vom 26.11.2026
 - **E…** = [`ux/DESIGN-ENTSCHEIDUNGEN.md`](ux/DESIGN-ENTSCHEIDUNGEN.md)
 - **MK** = [`ux/MARKENKERN.md`](ux/MARKENKERN.md)
-- **ZL** = Zusammenfassung des Design-Gesprächs zum Lernen (`ux/ZUSAMMENFASSUNG-LERNEN-CHAT.md`, liegt noch nicht im Repo). E34 bis E37 sind dort zitiert. Ihre Einträge für `DESIGN-ENTSCHEIDUNGEN.md` liegen auf dem Branch `claude/design-abgrenzung` und sind noch nicht auf main.
+- **ZL** = Zusammenfassung des Design-Gesprächs zum Lernen: [`ux/ZUSAMMENFASSUNG-LERNEN-CHAT.md`](ux/ZUSAMMENFASSUNG-LERNEN-CHAT.md). E34 bis E37 sind dort zitiert. Ihre Einträge für `DESIGN-ENTSCHEIDUNGEN.md` liegen auf dem Branch `claude/design-abgrenzung` und sind noch nicht auf main.
 
 ---
 
