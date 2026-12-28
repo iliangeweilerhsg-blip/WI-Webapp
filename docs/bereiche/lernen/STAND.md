@@ -11,7 +11,7 @@ Status: AKTIV im Pilot. Der Owner hat am 26.11.2026 den Pilot mit lernen und wis
 - Anleitungen: [LERNEN.md](../../anleitungen/LERNEN.md), [KARTEN-PRUEFEN.md](../../anleitungen/KARTEN-PRUEFEN.md).
 
 ## Läuft
-- Noch nichts. Zuerst Leitbild-Gespräch.
+- Leitbild-Gespräch mit dem Architekten. Arbeitsstand in [GESAMTBILD.md](../../GESAMTBILD.md) und [LERNGRUNDLAGEN.md](../../LERNGRUNDLAGEN.md), noch nicht freigegeben.
 
 ## Fertig seit letzter Übersicht
 - Karten verwalten (F-LRN-16) und Karte von Hand anlegen (B5) im Web.
