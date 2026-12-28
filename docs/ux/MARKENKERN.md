@@ -172,14 +172,53 @@ Nicht bewusst weggelassen, er wusste nur nicht, wie er sie umschreiben soll.
 - ✅ **Bewusstseinsphasen aus dem Marketing (Bahn, geklärt):** Laut Owner ein Grundprinzip, das die Wachheit von Menschen in Phasen einteilt, in denen sie zum Beispiel empfänglich für Werbung sind oder nicht. Quelle ist die **Aktivierungstheorie** der Konsumentenforschung (Kroeber-Riel): tonische und phasische Aktivierung sowie die Lambda-Hypothese. Vom Owner bestätigt: Lambda-Hypothese. Für das Design gilt nur die belegte Kernaussage: Die Wachheit schwankt über den Tag, und die Bahn soll die Aktivierung vor der Vorlesung anheben („Kopf aufwecken“).
 
 ### Offen für spätere Schritte
-- **Erste Frage für Schritt 1.4:** Meldet er sich je von selbst, etwa mit Erinnerungen, oder nur, wenn du die App öffnest? Spannung zwischen Attribut 4 („nicht aufdringlich“) und dem Ziel, eine bessere Alternative zu TikTok zu sein. Nach Fogg braucht ein Verhalten einen Auslöser.
 - **Serien, Punkte, Verlust (eigene Funktion mit Recherche):** Was wird gezählt, kann es verloren gehen, wie baut man es wieder auf? Nutzen durch tägliches Kommen gegen Demotivation nach einem Verlust. Erfahrung des Owners: 400 Snapchat-Flammen, einmal vergessen, alles weg. Das machte ihn traurig, und er hat danach nicht neu angefangen.
 - **Verhaltensanalyse:** Die App lernt, wann der Owner wie viel schafft (Phase 3, Funktionsumfang).
 - **Duolingo als Vorbild für verspieltes Aussehen.** Bisher nur von Screenshots bekannt (Phase 2, Moodboard).
 
 ## 4. Abgrenzung
 
-*offen*
+*In Arbeit.* Hier steht, was die App **nie** sein oder tun darf. Grenzen lassen sich oft leichter prüfen als Ziele, weil die Frage „Tut sie X?“ eine Ja-oder-Nein-Antwort hat.
+
+### Meldet er sich von selbst? ✅ (E34)
+*Owner:* Er darf sich melden. Über Kalender und Moodle kennt die App deinen Stundenplan und weiß ungefähr, wann du los musst. Du kannst angeben, wann du schlafen gehst. Ist der Abstand zwischen dem Lernen am Schreibtisch und dem Schlafengehen zu gering, brauchst du keine Mitteilung. **Aufdringlich wird es, wenn du zu dem Zeitpunkt schon mit etwas anderem beschäftigt bist und diese Beschäftigung geplant oder nachvollziehbar war.**
+
+*Prüfbar:* Für jede Mitteilung lässt sich sagen, ob sie in eine geplante oder nachvollziehbare Beschäftigung fällt. Wenn ja, ist sie ein Fehler.
+
+*Hintergrund:* Unterbrechungen kosten am wenigsten an natürlichen Übergängen zwischen zwei Tätigkeiten und am meisten mitten in einer Aufgabe (Iqbal & Bailey 2008). Mitteilungen, die zur Lage passen, statt zu festen Uhrzeiten zu kommen, heißen in der Forschung *Just-in-Time-Interventionen* (Nahum-Shani et al. 2018).
+
+### Wenn du eine Kurzvideo-Plattform öffnest 🔶 (E35)
+*Owner:* In dem Moment, in dem du auf eine Plattform mit Kurzvideos gehst, braucht es einen Anstoß. Vielleicht keine Mitteilung, sondern ein Banner: „Willst du das jetzt wirklich machen?“ Eventuell gekoppelt an einen App-Blocker. Der Grund: Der Wechsel in die Lern-App bringt dir viel mehr als Scrollen. Du verschwendest keine Zeit, lernst sogar etwas und schadest deiner psychischen Gesundheit nicht durch Doomscrolling.
+
+*Hintergrund:* Genau so arbeitet die App *one sec*. Sie schiebt vor Instagram oder TikTok eine kurze Pause mit einer Frage. In einer Studie wurden die Apps danach in gut einem Drittel der Fälle gar nicht mehr geöffnet, und nach sechs Wochen sank die Zahl der Öffnungen deutlich (Grüning, Riedel & Lorenz-Spreen 2023, PNAS). Wirksam war dort die **Reibung** selbst, also die kurze Pause und die Frage, keine Argumente.
+
+*Spannung aus der Prüfung (offen):* Die Begründung ist ein guter Grund für die Funktion. Als Text im Banner würde sie aber urteilen („du schadest deiner Gesundheit“), mit Worten statt Taten überzeugen und einen Nutzen behaupten, den die App im Einzelfall nicht belegen kann. Wer sich belehrt fühlt, wehrt sich eher gegen die Botschaft (Reaktanz, Brehm 1966). 
+
+### Was das Banner zeigt ✅ (E36)
+*Owner:* Die Nachricht muss **positiv** verpackt sein, passend zu seiner Persönlichkeit. TikTok wird nicht schlechtgeredet. Das Banner zeigt deinen **Score**. Der Baum war nur ein Bild dafür, wie der Score aussieht, ist noch offen. Dazu steht eine **Frage** auf dem Bildschirm, die du mit wenig Anstrengung beantworten kannst oder die du gerade frisch gelernt hast. Du wirst sie in deinem Kopf auf jeden Fall beantworten, ob du danach auf TikTok gehst oder nicht. Und wenn du das tust, ist der Weg zum Wechsel in die App nicht mehr weit.
+
+*Prüfbar:*
+- Kein Wort gegen TikTok oder gegen dich. Kein Urteil, keine Behauptung über Schaden oder Nutzen.
+- Die Frage ist in wenigen Sekunden im Kopf lösbar.
+- Die Wahl bleibt sichtbar bei dir.
+
+*Hintergrund:*
+- **Kleiner erster Schritt:** Wer einer kleinen Bitte nachkommt, folgt eher einer größeren (Fuß-in-der-Tür, Freedman & Fraser 1966). Nach Fogg senkt eine leichte Frage die Hürde.
+- **Angefangenes will man beenden:** Unterbrochene Aufgaben nimmt man gern wieder auf (Ovsiankina 1928). Eine offene Frage zieht den Kopf mit.
+- **Auch der „verlorene“ Fall ist ein Gewinn:** Schon das Beantworten im Kopf ist Abrufübung und stärkt das Gedächtnis (Testeffekt, Roediger & Karpicke 2006). Selbst wenn du danach scrollst, hast du gelernt. Das passt zu E15: Erfolg ist relativ.
+
+### Was der Score im Banner auslöst ✅ (E37)
+*Owner:* Er zeigt dir, was **schon gewachsen** ist, **nie, was du verlierst**. Das Banner löst nichts Negatives aus. Zum Score steht **kein Text**. Ohne Text regt er eher dazu an, ihn noch größer werden zu lassen.
+
+*Prüfbar:*
+- Kein Verlust, kein Rückgang, keine Warnung im Banner.
+- Kein Text zum Score. Er spricht für sich.
+
+*Hintergrund:* Rückmeldung über die eigene Kompetenz stärkt die innere Motivation, solange sie **informiert** und nicht **kontrolliert** (Kognitive Bewertungstheorie, Deci & Ryan). Ein Kommentar wie „Lass ihn nicht verkümmern“ würde kontrollieren, das bloße Bild informiert. Sichtbarer Fortschritt motiviert (Fortschrittsprinzip, Amabile & Kramer 2011). Ob das ohne Text hier wirklich stärker wirkt, ist eine Annahme und wird im Alltagstest beobachtet (Phase 6).
+
+### Noch zu klären in 1.4
+- Was passiert, wenn du eine Mitteilung ignorierst?
+- Wofür er **nicht** lobt (aus 1.3 verschoben)
 
 ## 5. Design-Prinzipien
 
