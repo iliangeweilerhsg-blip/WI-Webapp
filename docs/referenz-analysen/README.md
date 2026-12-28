@@ -10,3 +10,9 @@ Aufbau pro Funktion:
 - **Unsere Umsetzung:** wie wir es selbst bauen und wo es besser wird
 
 Kein dekompilierter fremder Code, nur Beschreibungen in eigenen Worten.
+
+## Marktanalyse und Rechtslage (Dezember 2026)
+
+- [`reports/Marktanalyse Studien Lernapps.md`](reports/Marktanalyse%20Studien%20Lernapps.md): Welche Lern-Apps es für Studierende gibt, wie gut sie laufen, und was unser Markt ist.
+- [`reports/Rechtslage Vorlesungsaufzeichnung.md`](reports/Rechtslage%20Vorlesungsaufzeichnung.md): Ob und wie Studierende Vorlesungen aufnehmen und mit KI verarbeiten dürfen. Recherche, keine Rechtsberatung.
+- Die Notizen der einzelnen Rechercheure liegen unter `research_notes/`. Sie sind Rohmaterial; zitiert wird aus den Berichten.
