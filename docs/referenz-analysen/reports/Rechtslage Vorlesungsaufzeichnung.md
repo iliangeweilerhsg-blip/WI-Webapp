@@ -128,7 +128,7 @@ Alles in diesem Abschnitt sind **abgeleitete Empfehlungen**. Sie folgen aus den 
 
 ### Die Annahme in der Spezifikation muss neu gefasst werden
 
-Der Satz „Die Vorlesungen dürfen aufgenommen werden“ in `docs/spezifikation/01-PRODUKT.md` stimmt so nicht. In Potsdam braucht jede Tonaufnahme in einer Veranstaltung eine Genehmigung. Ob sie vorliegt, hängt von der einzelnen Veranstaltung ab. Ein Vorschlag für den Architekten: *„Vorlesungen werden nur aufgenommen, wenn für die Veranstaltung eine Genehmigung vorliegt (in der Regel bei der Lehrperson eingeholt; wer nach der Hausordnung zuständig ist, ist noch zu klären) und in der App festgehalten ist (Hausordnung UP § 5 Abs. 1 Nr. 6). Wortbeiträge anderer Studierender werden nicht aufgenommen. Ohne Genehmigung arbeitet die App nur mit Folien und Handschrift.“* Die Spezifikation ändert nur der Architekt. Dieser Bericht ändert sie nicht.
+Der Satz „Die Vorlesungen dürfen aufgenommen werden“ in `docs/spezifikation/01-PRODUKT.md` stimmt so nicht. In Potsdam braucht jede Tonaufnahme in einer Veranstaltung eine Genehmigung. Ob sie vorliegt, hängt von der einzelnen Veranstaltung ab. Ein Vorschlag für den Architekten: *„Vorlesungen werden nur aufgenommen, wenn für die Veranstaltung eine Genehmigung vorliegt (vorerst bei der Lehrperson eingeholt; wer nach der Hausordnung zuständig ist, ist noch zu klären) und in der App festgehalten ist (Hausordnung UP § 5 Abs. 1 Nr. 6). Wortbeiträge anderer Studierender werden nicht aufgenommen. Ohne Genehmigung arbeitet die App nur mit Folien und Handschrift.“* Die Spezifikation ändert nur der Architekt. Dieser Bericht ändert sie nicht.
 
 ### Was der Owner jetzt für Version 1 tun sollte
 
